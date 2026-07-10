@@ -12,7 +12,7 @@
 // Safety Limit: The cell busbars and contactors are rated for 150A continuous.
 // A sudden charge spike exceeding 150A will trigger immediate contactor shutdown
 // to prevent thermal runaway / cell degradation.
-#define CHARGE_CURRENT_LIMIT_AMPS  150.0f
+#define CHARGE_CURRENT_LIMIT_AMPS  80.0f  // Drastically reduced charging limit
 
 typedef struct {
     float cell_temperatures[16];
